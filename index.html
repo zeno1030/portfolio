@@ -3,256 +3,401 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="백엔드 개발자 권지환의 포트폴리오. Spring Boot, 데이터베이스 설계, AWS 배포와 성능 개선 경험을 소개합니다.">
-  <meta name="theme-color" content="#f8fafc">
-  <title>권지환 · 백엔드 개발자</title>
-  <link rel="stylesheet" href="./styles.css?v=20261201-5">
-  <script src="./script.js?v=20261201-5" defer></script>
+  <meta name="description" content="백엔드 개발자 권지환의 포트폴리오. Spring Boot API 개발, 데이터베이스 설계, AWS 배포와 성능 개선 경험을 소개합니다.">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>권지환 | 백엔드 개발자 포트폴리오</title>
+  <link rel="stylesheet" href="./styles.css?v=20261201-7">
+  <script src="./script.js?v=20261201-7" defer></script>
 </head>
 <body>
-  <a class="skip" href="#main">본문으로 이동</a>
-  <header class="header">
-    <div class="wrap header-inner">
-      <a class="brand" href="#main"><span class="monogram" aria-hidden="true">K.</span> 권지환 포트폴리오</a>
-      <nav aria-label="주 메뉴">
-        <a href="#education">이력</a>
-        <a href="#experience">경력</a>
-        <a href="#projects">프로젝트</a>
-        <a href="#links">연락처</a>
+  <a class="skip-link" href="#main">본문으로 이동</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#main">
+        <span class="brand-name">권지환</span>
+        <span class="brand-role">백엔드 개발자</span>
+      </a>
+      <nav class="main-nav" aria-label="주 메뉴">
+        <a href="#education" data-nav="resume">이력</a>
+        <a href="#projects" data-nav="projects">프로젝트</a>
+        <a href="#links" data-nav="contact">연락처</a>
       </nav>
     </div>
   </header>
-  <main id="main">
-    <section class="hero" aria-labelledby="intro">
-      <div class="wrap hero-inner">
-        <div class="identity">
-          <p class="profession">백엔드 개발자</p>
-          <h1 id="intro">권지환</h1>
-          <p class="roman-name" lang="en">Kwon Ji Hwan</p>
-        </div>
-        <div class="portrait"><img src="./assets/portrait.jpg" width="354" height="472" alt="권지환의 증명사진"></div>
-        <p class="intro">맡은 일은 끝까지 책임지고 완수합니다. 개발 과정에서 문제를 발견하면 스스로 원인을 파악하고 해결하며, 개선이 필요한 부분은 먼저 제안하고 실행합니다.</p>
-      </div>
-    </section>
 
-    <section class="wrap section" id="education" aria-labelledby="education-heading">
-      <h2 id="education-heading">교육</h2>
-      <div class="education-groups">
-        <div class="education-group">
-          <h3 class="education-type">학교교육</h3>
-          <div class="row">
-            <div><h4>전북대학교</h4><p>IT정보공학과 학사 졸업</p></div>
-            <p class="date">2017.03–2023.02</p>
-          </div>
-        </div>
-        <div class="education-group">
-          <h3 class="education-type">직업교육</h3>
-          <div class="row">
-            <div>
-              <h4>[구름 x 인프런] 자바 스프링 &amp; 리액트 풀스택 개발자 성장 과정</h4>
-              <p>우수팀 수료</p>
-            </div>
-            <p class="date"><time datetime="2023-12-08">2023-12-08</time> ~ <time datetime="2024-06-21">2024-06-21</time></p>
-          </div>
+  <main id="main" tabindex="-1">
+    <section class="hero container" aria-labelledby="profile-name">
+      <div class="hero-copy">
+        <p class="eyebrow">백엔드 개발자</p>
+        <h1 id="profile-name">권지환</h1>
+        <p class="english-name" lang="en">Kwon Ji Hwan</p>
+        <p class="hero-lead">맡은 일은 끝까지 책임지고 완수합니다.</p>
+        <p class="hero-description">개발 과정에서 문제를 발견하면 스스로 원인을 파악하고 해결하며, 개선이 필요한 부분은 먼저 제안하고 실행합니다.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">프로젝트 살펴보기</a>
+          <a class="button button-secondary" href="#education">이력 보기</a>
         </div>
       </div>
-    </section>
-
-    <section class="wrap section" id="about" aria-labelledby="about-heading">
-      <h2 id="about-heading">자기소개</h2>
-      <div class="about">
-        <p>스타트업에서 10개월간 백엔드 개발을 맡으며 SQL과 NoSQL을 활용한 DB 설계 및 운영을 경험했습니다. 구름 풀스택 개발 성장 과정에서는 팀 프로젝트를 완수했고, 과정 수료 후에도 CodeyThon과 러닝 플래닛의 코드를 리팩터링하며 배운 내용을 적용했습니다.</p>
-        <p>러닝 플래닛에서는 이미지 등록 중 반복되는 INSERT를 찾아 일괄 저장으로 바꾸고, JMeter로 개선 효과를 확인했습니다.</p>
-      </div>
-    </section>
-
-    <section class="wrap section" id="skills" aria-labelledby="skills-heading">
-      <h2 id="skills-heading">기술 스택</h2>
-      <dl class="skills rows">
-        <div><dt>언어</dt><dd>Java, Kotlin, Python</dd></div>
-        <div><dt>백엔드</dt><dd>Spring Boot, Spring Security, Querydsl</dd></div>
-        <div><dt>데이터·인프라</dt><dd>MySQL, MongoDB, AWS EC2·S3, GitHub Actions</dd></div>
-        <div><dt>테스트·문서화</dt><dd>JUnit 5, JMeter, REST Docs, Swagger</dd></div>
-      </dl>
-    </section>
-
-    <section class="wrap section" id="activities" aria-labelledby="activities-heading">
-      <h2 id="activities-heading">대외활동</h2>
-      <div class="rows">
-        <div class="row">
-          <div><h3>전북대학교 시각지능연구실 학부 연구생</h3><p>영상 개선과 객체 감지 논문을 읽고 세미나를 진행했습니다. 팀원과 함께 폭력 감지 CCTV를 개발해 교내 공모전에서 우수상을 받았습니다.</p></div>
-          <p class="date">2022</p>
-        </div>
-        <div class="row">
-          <div><h3>프로보노 공모전 · 동상</h3><p>Unity와 Blender를 활용해 장애인 화재 대피 가상현실 훈련 프로그램을 제작했습니다.</p></div>
-          <p class="date">2022</p>
-        </div>
-        <div class="row">
-          <div><h3>한이음 팀 프로젝트 · 입선</h3><p>PM을 맡아 WebRTC와 WebGL 기반 아바타 화상 채팅을 기획하고 개발했습니다.</p></div>
-          <p class="date">2022</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="wrap section" id="certifications" aria-labelledby="certifications-heading">
-      <h2 id="certifications-heading">자격증</h2>
-      <div class="rows">
-        <div class="row">
-          <div><h3>정보처리기사</h3><p>한국산업인력공단</p></div>
-          <p class="date">2025.12</p>
-        </div>
-        <div class="row">
-          <div><h3>TOEIC (840)</h3><p>한국TOEIC위원회</p></div>
-          <p class="date">2025.12</p>
-        </div>
-        <div class="row">
-          <div><h3>TOEIC Speaking Advanced Low (AL)</h3><p>한국TOEIC위원회</p></div>
-          <p class="date">2025.01</p>
-        </div>
-        <div class="row">
-          <div><h3>SQLD</h3><p>한국데이터산업진흥원</p></div>
-          <p class="date">2024.12</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="wrap section" id="experience" aria-labelledby="experience-heading">
-      <h2 id="experience-heading">경력</h2>
-      <div class="rows">
-        <div class="row">
-          <div><h3>소셜라우더</h3><p>개발부 사원 · 백엔드 개발, DB 설계 및 관리, AWS 서버 구축, 배포 자동화</p></div>
-          <p class="date">2022.12–2023.09 · 10개월</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="wrap section" id="projects" aria-labelledby="project-heading">
-      <h2 id="project-heading">프로젝트</h2>
-      <div class="filters" role="group" aria-label="프로젝트 유형" hidden>
-        <button type="button" data-filter="all" aria-pressed="true">전체</button>
-        <button type="button" data-filter="work" aria-pressed="false">실무</button>
-        <button type="button" data-filter="team" aria-pressed="false">사이드 팀</button>
-      </div>
-      <p id="filter-status" class="sr-only" role="status"></p>
-      <div class="projects">
-        <article class="card" data-category="work">
-          <div class="card-heading">
-            <p class="meta">실무 · 2023.04–2023.07</p>
-            <h3>무비보드</h3>
-            <p class="role">PM · 백엔드 및 크롤링 개발</p>
-          </div>
-          <div class="card-description">
-            <p>영화 관람객 반응을 수집·분석해 긍정과 부정 반응의 비율을 확인하고, 홍보 조건에 맞는 인플루언서와 예상 비용을 조회하는 플랫폼입니다.</p>
-          </div>
-          <ul class="tags" aria-label="사용 기술"><li>Kotlin</li><li>Python</li><li>Spring Boot</li><li>MongoDB</li><li>MySQL</li><li>AWS</li></ul>
-          <div class="card-footer">
-            <details>
-              <summary>구현과 문제 해결</summary>
-              <ul>
-                <li>MongoDB의 관람객 반응에 7개 동적 검색 조건을 적용했습니다. MySQL의 인플루언서 정보는 Querydsl로 조회했습니다.</li>
-                <li>MongoDB 조회에 SQL이 실행되던 문제를 Criteria로 우회한 뒤, MongoDB용 Querydsl 설정을 구성해 조회를 구현했습니다.</li>
-                <li>GitHub Actions로 배포를 자동화하고, EC2의 MongoDB 데이터를 매일 자정에 S3로 백업하도록 구성했습니다.</li>
-              </ul>
-            </details>
-            <a class="text-link" href="https://zeno1030.tistory.com/24">MongoDB 기술 글</a>
-
-          </div>
-        </article>
-
-        <article class="card" data-category="team">
-          <div class="card-heading">
-            <p class="meta">사이드 팀 · 2024.03–2024.05</p>
-            <h3>CodeyThon</h3>
-            <p class="role">백엔드 리더 · 백엔드 개발</p>
-          </div>
-          <div class="card-description">
-            <p>웹 IDE에서 함께 알고리즘 문제를 풀고, 채팅과 랭킹을 통해 풀이를 공유하고 경쟁할 수 있는 서비스입니다.</p>
-          </div>
-          <ul class="tags" aria-label="사용 기술"><li>Java</li><li>Spring Boot</li><li>Spring Security</li><li>STOMP</li><li>MySQL</li></ul>
-          <div class="card-footer">
-            <details>
-              <summary>구현과 문제 해결</summary>
-              <ul>
-                <li>Spring Security로 회원가입·로그인을 구현하고, 비밀번호는 bcrypt 해시로 저장했습니다.</li>
-                <li>STOMP로 대기실 입장 알림과 채팅, 게임 진행을 구현했습니다. 연결이 끊기는 문제를 조사해 STOMP 인터셉터에서 JWT를 검증하도록 구성했습니다.</li>
-                <li>요청마다 경험치를 계산하던 랭킹을 개선하기 위해, 배치 작업으로 미리 집계한 데이터를 조회하는 방식을 제안했습니다.</li>
-              </ul>
-            </details>
-            <a class="text-link" href="https://github.com/zeno1030/Codeython-server">서버 코드</a>
-
-          </div>
-        </article>
-
-        <article class="card" data-category="team">
-          <div class="card-heading">
-            <p class="meta">사이드 팀 · 2024.05 시작</p>
-            <h3>러닝 플래닛</h3>
-            <p class="role">백엔드 리더 · 백엔드 개발</p>
-          </div>
-          <div class="card-description">
-            <p>러닝 거리와 경험치에 따라 행성 이미지가 바뀌고, 크루나 개인이 미션과 랭킹에 참여할 수 있는 러닝 앱입니다.</p>
-            <div class="result">
-              <strong>73초 → 58초</strong>
-              <span>이미지 등록 부하 테스트 · 사용자 100명, 1인당 10장</span>
-            </div>
-          </div>
-          <ul class="tags" aria-label="사용 기술"><li>Java</li><li>Spring Boot</li><li>MySQL</li><li>AWS S3</li><li>JMeter</li></ul>
-          <div class="card-footer">
-            <details>
-              <summary>구현과 문제 해결</summary>
-              <ul>
-                <li>게시글·댓글·좋아요와 행성 진행도, 크루·개인 랭킹을 구현했습니다. 이미지는 S3에 저장하고 DB에는 URL을 기록했습니다.</li>
-                <li>이미지 URL을 개별 INSERT하던 로직을 JdbcTemplate 일괄 INSERT로 바꿨습니다. 동일한 JMeter 부하에서 73초에서 58초로 줄었습니다.</li>
-                <li>S3 연동을 인터페이스로 분리해 테스트에는 Mock URL을 사용했습니다. 논리 삭제 후 테스트 데이터가 남는 문제는 정리 로직을 JdbcTemplate으로 바꿔 해결했습니다.</li>
-              </ul>
-            </details>
-            <a class="text-link" href="https://github.com/zeno1030/Running-planet-server">서버 코드</a>
-            <a class="text-link" href="https://zeno1030.tistory.com/26">테스트 기술 글</a>
-
-          </div>
-        </article>
-
-        <article class="card" data-category="team">
-          <div class="card-heading">
-            <p class="meta">사이드 팀 · 2024.02 시작</p>
-            <h3>ToDaDiary</h3>
-            <p class="role">백엔드 개발</p>
-          </div>
-          <div class="card-description">
-            <p>GPT API로 키워드 기반 일기 초안을 만들고, 일기 내용을 바탕으로 감정 흐름을 확인하는 서비스입니다.</p>
-          </div>
-          <ul class="tags" aria-label="사용 기술"><li>Java</li><li>Spring Boot</li><li>AWS S3</li><li>MySQL</li><li>REST Docs</li><li>Swagger</li></ul>
-          <div class="card-footer">
-            <details>
-              <summary>구현과 문제 해결</summary>
-              <ul>
-                <li>일기 CRUD와 본문·이모지·이미지 저장을 구현하고, 이미지 저장소로 S3를 구성했습니다.</li>
-                <li>컨트롤러 테스트에서 API 문서를 생성하도록 구성했습니다. 자동 생성에서 누락되는 멀티파트 필드는 Swagger 명세에 직접 반영하기로 팀과 합의했습니다.</li>
-                <li>테스트에서는 실제 S3 업로드 없이 Mock 이미지 URL을 반환하도록 구성했습니다.</li>
-              </ul>
-            </details>
-
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="wrap section" id="links" aria-labelledby="links-heading">
-      <h2 id="links-heading">연락처와 링크</h2>
-      <ul class="portfolio-links">
-        <li><strong>이메일</strong><span>zeno1030@naver.com</span></li>
-        <li><strong>GitHub</strong><a href="https://github.com/zeno1030">github.com/zeno1030</a></li>
-        <li><strong>기술 블로그</strong><a href="https://zeno1030.tistory.com/">zeno1030.tistory.com</a></li>
+      <figure class="portrait">
+        <img src="./assets/portrait.jpg" width="354" height="472" alt="백엔드 개발자 권지환의 증명사진" fetchpriority="high" decoding="async">
+      </figure>
+      <ul class="hero-expertise" aria-label="주요 경험">
+        <li>Spring Boot API 개발</li>
+        <li>데이터베이스 설계</li>
+        <li>AWS 배포</li>
       </ul>
     </section>
 
-    <section class="wrap section" id="languages" aria-labelledby="languages-heading">
-      <h2 id="languages-heading">외국어</h2>
-      <div class="rows">
-        <div class="row"><div><h3>영어</h3><p>일상 회화 가능</p></div></div>
-      </div>
-    </section>
+    <div class="container resume">
+      <section class="resume-section" id="education" aria-labelledby="education-heading" data-nav-section="resume">
+        <h2 id="education-heading">교육</h2>
+        <div class="section-content education-groups">
+          <div class="education-group">
+            <h3 class="group-label">학교교육</h3>
+            <div class="entry">
+              <div>
+                <h4>전북대학교</h4>
+                <p>IT정보공학과 학사 졸업</p>
+              </div>
+              <p class="entry-date"><time datetime="2017-03">2017.03</time>–<time datetime="2023-02">2023.02</time></p>
+            </div>
+          </div>
+          <div class="education-group">
+            <h3 class="group-label">직업교육</h3>
+            <div class="entry">
+              <div>
+                <h4>[구름 x 인프런] 자바 스프링 &amp; 리액트 풀스택 개발자 성장 과정</h4>
+                <p>우수팀 수료</p>
+              </div>
+              <p class="entry-date"><time datetime="2023-12-08">2023-12-08</time> ~ <time datetime="2024-06-21">2024-06-21</time></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="resume-section" id="about" aria-labelledby="about-heading" data-nav-section="resume">
+        <h2 id="about-heading">자기소개</h2>
+        <div class="section-content prose">
+          <p>소셜라우더에서 10개월간 백엔드 개발을 맡으며 API 개발, SQL·NoSQL 데이터베이스 설계와 운영, AWS 환경 구축을 경험했습니다.</p>
+          <p>팀 프로젝트에서는 백엔드 리더로 설계와 구현을 진행했습니다. 이미지 저장 로직의 부하 테스트, 외부 저장소와 분리한 테스트 환경, 공통 예외 처리 등 기능을 검증하고 개선하는 작업에 집중했습니다.</p>
+        </div>
+      </section>
+
+      <section class="resume-section" id="skills" aria-labelledby="skills-heading" data-nav-section="resume">
+        <h2 id="skills-heading">기술 스택</h2>
+        <dl class="section-content skill-grid">
+          <div>
+            <dt>언어</dt>
+            <dd>Java, Kotlin, Python</dd>
+          </div>
+          <div>
+            <dt>백엔드</dt>
+            <dd>Spring Boot, Spring Security, STOMP</dd>
+          </div>
+          <div>
+            <dt>데이터·인프라</dt>
+            <dd>MySQL, MongoDB, Querydsl, AWS EC2·S3, GitHub Actions</dd>
+          </div>
+          <div>
+            <dt>테스트·문서화</dt>
+            <dd>JUnit 5, JMeter, REST Docs, Swagger</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="resume-section" id="activities" aria-labelledby="activities-heading" data-nav-section="resume">
+        <h2 id="activities-heading">대외활동</h2>
+        <div class="section-content entries">
+          <div class="entry">
+            <div>
+              <h3>전북대학교 시각지능연구실 학부 연구생</h3>
+              <p>영상 개선·객체 감지 논문을 읽고 세미나를 진행했습니다. 팀원과 폭력 감지 CCTV를 개발해 교내 공모전에서 우수상을 받았습니다.</p>
+            </div>
+            <p class="entry-date">2022</p>
+          </div>
+          <div class="entry">
+            <div>
+              <h3>프로보노 공모전 · 동상</h3>
+              <p>Unity와 Blender로 장애인 화재 대피 가상현실 훈련 프로그램을 제작했습니다.</p>
+            </div>
+            <p class="entry-date">2022</p>
+          </div>
+          <div class="entry">
+            <div>
+              <h3>한이음 팀 프로젝트 · 입선</h3>
+              <p>PM을 맡아 WebRTC와 WebGL 기반 아바타 화상 채팅을 기획하고 개발했습니다.</p>
+            </div>
+            <p class="entry-date">2022</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="resume-section" id="certifications" aria-labelledby="certifications-heading" data-nav-section="resume">
+        <h2 id="certifications-heading">자격증</h2>
+        <div class="section-content entries">
+          <div class="entry">
+            <div><h3>정보처리기사</h3><p>한국산업인력공단</p></div>
+            <p class="entry-date"><time datetime="2025-12">2025.12</time></p>
+          </div>
+          <div class="entry">
+            <div><h3>TOEIC (840)</h3><p>한국TOEIC위원회</p></div>
+            <p class="entry-date"><time datetime="2025-12">2025.12</time></p>
+          </div>
+          <div class="entry">
+            <div><h3>TOEIC Speaking Advanced Low (AL)</h3><p>한국TOEIC위원회</p></div>
+            <p class="entry-date"><time datetime="2025-01">2025.01</time></p>
+          </div>
+          <div class="entry">
+            <div><h3>SQLD</h3><p>한국데이터산업진흥원</p></div>
+            <p class="entry-date"><time datetime="2024-12">2024.12</time></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="resume-section" id="experience" aria-labelledby="experience-heading" data-nav-section="resume">
+        <h2 id="experience-heading">경력</h2>
+        <div class="section-content">
+          <div class="entry">
+            <div><h3>소셜라우더</h3><p>개발부 · 사원</p></div>
+            <p class="entry-date"><time datetime="2022-12">2022.12</time>–<time datetime="2023-09">2023.09</time> · 10개월</p>
+          </div>
+          <ul class="contributions experience-list">
+            <li>백엔드 API 개발과 프로젝트 기획</li>
+            <li>MySQL·MongoDB 데이터베이스 설계 및 관리</li>
+            <li>AWS 서버 구축과 GitHub Actions 배포 자동화</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="projects-section" id="projects" aria-labelledby="projects-heading" data-nav-section="projects">
+        <div class="section-heading">
+          <h2 id="projects-heading">프로젝트</h2>
+          <div class="filters" role="group" aria-label="프로젝트 유형" hidden>
+            <button type="button" data-filter="all" aria-pressed="true">전체</button>
+            <button type="button" data-filter="work" aria-pressed="false">실무</button>
+            <button type="button" data-filter="team" aria-pressed="false">사이드 팀</button>
+          </div>
+        </div>
+        <p id="filter-status" class="sr-only" role="status"></p>
+
+        <div class="projects">
+          <article class="project" id="movieboard" data-category="work" aria-labelledby="movieboard-heading">
+            <div class="project-meta">
+              <p class="project-category">실무 프로젝트</p>
+              <h3 id="movieboard-heading"><a href="#movieboard">무비보드</a></h3>
+              <p class="project-date">2023.04–2023.07</p>
+              <p class="project-role">PM · 백엔드·크롤링 개발</p>
+              <ul class="tags" aria-label="무비보드 사용 기술">
+                <li>Kotlin</li><li>Python</li><li>Spring Boot</li><li>MySQL</li><li>MongoDB</li><li>AWS</li>
+              </ul>
+            </div>
+            <div class="project-content">
+              <p class="project-description">영화 관련 게시글과 관람객 반응을 수집하고, 감정 분석 결과와 홍보 조건에 맞는 인플루언서를 조회하는 플랫폼입니다.</p>
+              <ul class="contributions">
+                <li>프로젝트 기획·DB 설계와 7개 조건의 동적 검색 구현</li>
+                <li>인플루언서 검색·비용 조회 및 GitHub Actions 배포 자동화</li>
+                <li>EC2 MongoDB 운영과 매일 자정 S3 백업 구성</li>
+              </ul>
+              <details class="case-study">
+                <summary>MongoDB 조회 오류를 해결한 과정</summary>
+                <div class="case-body">
+                  <div class="case-block">
+                    <h4>문제</h4>
+                    <p>MySQL에서 사용하던 Querydsl 구성을 MongoDB 조회에도 적용하면서 SQL 쿼리가 전송되고, 테이블을 찾지 못하는 오류가 발생했습니다.</p>
+                  </div>
+                  <div class="case-block">
+                    <h4>판단과 구현</h4>
+                    <p>출력된 쿼리를 확인해 설정 충돌을 파악했습니다. 우선 Criteria로 검색 기능을 구현한 뒤, MongoDB용 Querydsl 설정을 구성해 조회 로직을 개선했습니다.</p>
+                  </div>
+                  <figure class="evidence">
+                    <a href="./assets/movieboard-architecture.png" aria-label="무비보드 배포 구조 원본 이미지 보기">
+                      <img src="./assets/movieboard-architecture.png" width="1220" height="500" loading="lazy" decoding="async" alt="무비보드 배포 구조. GitHub의 컨테이너 이미지와 AWS ECR·ECS, 로드 밸런서, 데이터베이스가 연결되어 있습니다.">
+                    </a>
+                    <figcaption>프로젝트 당시 배포 구조</figcaption>
+                  </figure>
+                </div>
+              </details>
+              <div class="project-links">
+                <a href="https://zeno1030.tistory.com/24">MongoDB 기술 글</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project" id="codeython" data-category="team" aria-labelledby="codeython-heading">
+            <div class="project-meta">
+              <p class="project-category">사이드 팀 프로젝트</p>
+              <h3 id="codeython-heading"><a href="#codeython">CodeyThon</a></h3>
+              <p class="project-date">2024.03–2024.05</p>
+              <p class="project-role">백엔드 리더 · 백엔드 개발</p>
+              <ul class="tags" aria-label="CodeyThon 사용 기술">
+                <li>Java</li><li>Spring Boot</li><li>Spring Security</li><li>STOMP</li><li>MySQL</li>
+              </ul>
+            </div>
+            <div class="project-content">
+              <p class="project-description">웹 IDE에서 함께 알고리즘 문제를 풀고, 채팅과 경험치·랭킹을 통해 학습에 참여하는 서비스입니다.</p>
+              <ul class="contributions">
+                <li>DB 설계와 Spring Security·bcrypt 기반 회원가입·로그인 구현</li>
+                <li>STOMP 기반 대기실 채팅, 입장 알림, 실시간 게임 환경 구현</li>
+                <li>공통 예외 처리와 JUnit 5 단위 테스트 작성</li>
+              </ul>
+              <details class="case-study">
+                <summary>실시간 인증과 오류 응답을 정리한 과정</summary>
+                <div class="case-body">
+                  <div class="case-block">
+                    <h4>WebSocket 연결 해제</h4>
+                    <p>연결 직후 접속이 해제되는 문제를 조사했습니다. STOMP 인터셉터에서 JWT를 검증하도록 구성하고, WebSocket 경로의 접근 제어 설정을 조정했습니다.</p>
+                  </div>
+                  <div class="case-block">
+                    <h4>오류 상태 코드 복원</h4>
+                    <p>서로 다른 오류가 모두 403으로 반환되는 현상을 확인했습니다. Spring Security의 오류 경로 접근 제어를 조정해 원래의 오류 응답을 전달하도록 해결했습니다.</p>
+                  </div>
+                  <div class="case-block">
+                    <h4>추가로 제안한 개선</h4>
+                    <p>랭킹 요청마다 전체 경험치를 계산하는 구조에 대해, 배치 작업으로 미리 집계한 값을 조회하는 방식을 제안했습니다.</p>
+                  </div>
+                  <figure class="evidence">
+                    <a href="./assets/codeython-architecture.png" aria-label="CodeyThon 배포 구조 원본 이미지 보기">
+                      <img src="./assets/codeython-architecture.png" width="1160" height="640" loading="lazy" decoding="async" alt="CodeyThon 배포 구조. Krampoline에서 프런트엔드와 Spring Boot 백엔드가 HTTP·STOMP로 통신하며 MySQL을 사용합니다.">
+                    </a>
+                    <figcaption>프로젝트 당시 배포 구조</figcaption>
+                  </figure>
+                  <figure class="evidence">
+                    <a href="./assets/codeython-screens.png" aria-label="CodeyThon 서비스 화면 원본 이미지 보기">
+                      <img src="./assets/codeython-screens.png" width="2780" height="840" loading="lazy" decoding="async" alt="CodeyThon 팀 프로젝트의 대기실 채팅 화면과 알고리즘 풀이를 위한 웹 IDE 화면">
+                    </a>
+                    <figcaption>팀 프로젝트의 대기실과 웹 IDE 화면</figcaption>
+                  </figure>
+                </div>
+              </details>
+              <div class="project-links">
+                <a href="https://github.com/zeno1030/Codeython-server">GitHub 서버 코드</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project" id="running-planet" data-category="team" aria-labelledby="running-heading">
+            <div class="project-meta">
+              <p class="project-category">사이드 팀 프로젝트</p>
+              <h3 id="running-heading"><a href="#running-planet">러닝 플래닛</a></h3>
+              <p class="project-date">2024.05 시작</p>
+              <p class="project-role">백엔드 리더 · 백엔드 개발</p>
+              <ul class="tags" aria-label="러닝 플래닛 사용 기술">
+                <li>Java</li><li>Spring Boot</li><li>Querydsl</li><li>MySQL</li><li>AWS S3</li><li>JMeter</li>
+              </ul>
+            </div>
+            <div class="project-content">
+              <p class="project-description">러닝 거리와 경험치에 따라 행성 이미지가 바뀌고, 크루 활동과 미션에 참여할 수 있는 러닝 앱입니다.</p>
+              <ul class="contributions">
+                <li>게시글·댓글·좋아요와 S3 이미지 연동 구현</li>
+                <li>행성 진행도와 Querydsl 기반 개인·크루 랭킹 구현</li>
+                <li>이미지 URL 저장을 JdbcTemplate 일괄 INSERT로 개선</li>
+              </ul>
+
+              <figure class="benchmark" aria-labelledby="benchmark-heading">
+                <figcaption id="benchmark-heading">
+                  <span>이미지 등록 부하 테스트</span>
+                  <strong>15초 단축</strong>
+                </figcaption>
+                <div class="benchmark-measurement">
+                  <div><span>JPA 개별 INSERT</span><strong>73초</strong></div>
+                  <span class="benchmark-track" aria-hidden="true"><span class="benchmark-before"></span></span>
+                </div>
+                <div class="benchmark-measurement">
+                  <div><span>JdbcTemplate 일괄 INSERT</span><strong>58초</strong></div>
+                  <span class="benchmark-track" aria-hidden="true"><span class="benchmark-after"></span></span>
+                </div>
+                <p>JMeter · 사용자 100명, 1인당 이미지 10장<br>동일한 부하 조건에서 총 소요 시간을 비교했습니다.</p>
+              </figure>
+
+              <details class="case-study">
+                <summary>저장 성능과 테스트 환경을 개선한 과정</summary>
+                <div class="case-body">
+                  <div class="case-block">
+                    <h4>일괄 저장으로 변경</h4>
+                    <p>여러 이미지를 등록할 때 URL마다 INSERT가 실행되는 구조를 확인했습니다. JdbcTemplate 일괄 INSERT로 변경한 뒤 같은 조건으로 부하 테스트를 진행해 73초와 58초의 결과를 비교했습니다.</p>
+                  </div>
+                  <div class="case-block">
+                    <h4>외부 저장소와 테스트 분리</h4>
+                    <p>이미지 저장 기능을 인터페이스로 분리하고 테스트에서는 Mock URL을 반환하도록 구성했습니다. 실제 S3 업로드 없이 기능을 검증할 수 있게 했습니다.</p>
+                  </div>
+                  <div class="case-block">
+                    <h4>논리 삭제 후 데이터 정리</h4>
+                    <p>논리 삭제 조건 때문에 테스트 종료 후 데이터가 남는 문제를 로그로 확인했습니다. 데이터 정리에 JdbcTemplate을 사용해 다음 테스트에 영향을 주던 잔여 데이터를 제거했습니다.</p>
+                  </div>
+                  <figure class="evidence">
+                    <a href="./assets/running-architecture.png" aria-label="러닝 플래닛 배포 구조 원본 이미지 보기">
+                      <img src="./assets/running-architecture.png" width="1170" height="508" loading="lazy" decoding="async" alt="러닝 플래닛 배포 구조. AWS의 프런트엔드와 Java Spring 백엔드, 데이터베이스 및 GitHub 연동 구성이 표시되어 있습니다.">
+                    </a>
+                    <figcaption>프로젝트 당시 배포 구조</figcaption>
+                  </figure>
+                </div>
+              </details>
+              <div class="project-links">
+                <a href="https://github.com/zeno1030/Running-planet-server">GitHub 서버 코드</a>
+                <a href="https://zeno1030.tistory.com/26">테스트 기술 글</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project" id="todadiary" data-category="team" aria-labelledby="toda-heading">
+            <div class="project-meta">
+              <p class="project-category">사이드 팀 프로젝트</p>
+              <h3 id="toda-heading"><a href="#todadiary">ToDaDiary</a></h3>
+              <p class="project-date">2024.02 시작</p>
+              <p class="project-role">백엔드 개발</p>
+              <ul class="tags" aria-label="ToDaDiary 사용 기술">
+                <li>Java</li><li>Spring Boot</li><li>MySQL</li><li>AWS S3</li><li>REST Docs</li><li>Swagger</li>
+              </ul>
+            </div>
+            <div class="project-content">
+              <p class="project-description">GPT API로 키워드 기반 일기 초안을 만들고, 작성한 일기의 감정 흐름을 확인하는 서비스입니다.</p>
+              <ul class="contributions">
+                <li>일기 CRUD와 본문·이모지·이미지 저장 기능 구현</li>
+                <li>AWS S3 이미지 저장 환경 구성 및 테스트용 Mock URL 적용</li>
+                <li>컨트롤러 테스트 기반 API 문서 생성 환경 구성</li>
+              </ul>
+              <details class="case-study">
+                <summary>멀티파트 API 문서의 누락을 검토한 과정</summary>
+                <div class="case-body">
+                  <div class="case-block">
+                    <h4>문제</h4>
+                    <p>멀티파트 요청의 DTO·이미지 파일 입력 항목이 REST Docs와 연동한 Swagger 명세에서 누락됐습니다.</p>
+                  </div>
+                  <div class="case-block">
+                    <h4>검토와 결정</h4>
+                    <p>각 도구를 단독으로 사용했을 때와 연동했을 때의 차이를 확인했습니다. 팀과 논의해 멀티파트 요청이 필요한 API는 명세를 수동으로 반영하는 방식을 결정했습니다.</p>
+                  </div>
+                </div>
+              </details>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="resume-section contact-section" id="links" aria-labelledby="links-heading" data-nav-section="contact">
+        <h2 id="links-heading">연락처와 링크</h2>
+        <dl class="section-content contact-list">
+          <div><dt>이메일</dt><dd class="contact-email">zeno1030@naver.com</dd></div>
+          <div><dt>GitHub</dt><dd><a href="https://github.com/zeno1030">github.com/zeno1030</a></dd></div>
+          <div><dt>기술 블로그</dt><dd><a href="https://zeno1030.tistory.com/">zeno1030.tistory.com</a></dd></div>
+        </dl>
+      </section>
+
+      <section class="resume-section" id="languages" aria-labelledby="languages-heading" data-nav-section="contact">
+        <h2 id="languages-heading">외국어</h2>
+        <div class="section-content entry">
+          <div><h3>영어</h3><p>일상 회화 가능</p></div>
+        </div>
+      </section>
+    </div>
   </main>
-  <footer class="footer" id="contact"><div class="wrap"><span>권지환 · 백엔드 개발자</span><a href="#main">맨 위로</a></div></footer>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>권지환 · 백엔드 개발자</span>
+      <a href="#main">맨 위로</a>
+    </div>
+  </footer>
 </body>
 </html>
