@@ -6,8 +6,8 @@
   <meta name="description" content="백엔드 개발자 권지환의 포트폴리오. Spring Boot API 개발, 데이터베이스 설계, AWS 배포와 성능 개선 경험을 소개합니다.">
   <meta name="theme-color" content="#f5f7fb">
   <title>권지환 | 백엔드 개발자 포트폴리오</title>
-  <link rel="stylesheet" href="./styles.css?v=20261201-7">
-  <script src="./script.js?v=20261201-7" defer></script>
+  <link rel="stylesheet" href="./styles.css?v=20261201-12">
+  <script src="./script.js?v=20261201-9" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">본문으로 이동</a>
@@ -173,34 +173,35 @@
       <section class="projects-section" id="projects" aria-labelledby="projects-heading" data-nav-section="projects">
         <div class="section-heading">
           <h2 id="projects-heading">프로젝트</h2>
-          <div class="filters" role="group" aria-label="프로젝트 유형" hidden>
-            <button type="button" data-filter="all" aria-pressed="true">전체</button>
-            <button type="button" data-filter="work" aria-pressed="false">실무</button>
-            <button type="button" data-filter="team" aria-pressed="false">사이드 팀</button>
-          </div>
         </div>
-        <p id="filter-status" class="sr-only" role="status"></p>
-
-        <div class="projects">
+        <div class="project-explorer">
+          <nav class="project-picker" aria-label="프로젝트 선택" hidden>
+            <button type="button" data-project="movieboard" aria-controls="movieboard" aria-pressed="true">무비보드</button>
+            <button type="button" data-project="codeython" aria-controls="codeython" aria-pressed="false">CodeyThon</button>
+            <button type="button" data-project="running-planet" aria-controls="running-planet" aria-pressed="false">러닝 플래닛</button>
+            <button type="button" data-project="todadiary" aria-controls="todadiary" aria-pressed="false">ToDaDiary</button>
+          </nav>
+          <div class="projects">
           <article class="project" id="movieboard" data-category="work" aria-labelledby="movieboard-heading">
-            <div class="project-meta">
-              <p class="project-category">실무 프로젝트</p>
-              <h3 id="movieboard-heading"><a href="#movieboard">무비보드</a></h3>
-              <p class="project-date">2023.04–2023.07</p>
-              <p class="project-role">PM · 백엔드·크롤링 개발</p>
-              <ul class="tags" aria-label="무비보드 사용 기술">
-                <li>Kotlin</li><li>Python</li><li>Spring Boot</li><li>MySQL</li><li>MongoDB</li><li>AWS</li>
-              </ul>
+            <div class="project-header">
+              <div class="project-meta">
+                <h3 id="movieboard-heading"><a href="#movieboard">무비보드</a></h3>
+                <p class="project-caption">2023.04–2023.07 · PM · 백엔드·크롤링 개발</p>
+              </div>
+              <nav class="project-links" aria-label="프로젝트 관련 자료">
+                <a class="notion-link" href="https://mixed-gargoyle-a30.notion.site/MovieBoard-23-04-23-07-161a262f9ced4f309130544a9c10e9bb" aria-label="무비보드 이슈 해결 방법 (Notion)">이슈 해결 방법</a>
+                <a href="https://zeno1030.tistory.com/24" aria-label="MongoDB 기술 블로그 글">기술 블로그</a>
+              </nav>
             </div>
             <div class="project-content">
               <p class="project-description">영화 관련 게시글과 관람객 반응을 수집하고, 감정 분석 결과와 홍보 조건에 맞는 인플루언서를 조회하는 플랫폼입니다.</p>
+              <h4 class="project-subheading">담당한 일</h4>
               <ul class="contributions">
-                <li>프로젝트 기획·DB 설계와 7개 조건의 동적 검색 구현</li>
-                <li>인플루언서 검색·비용 조회 및 GitHub Actions 배포 자동화</li>
-                <li>EC2 MongoDB 운영과 매일 자정 S3 백업 구성</li>
+                <li>프로젝트 기획·DB 설계, 7개 조건 검색과 인플루언서 조회 구현</li>
+                <li>EC2 MongoDB 운영, S3 일일 백업과 GitHub Actions 배포 자동화</li>
               </ul>
               <details class="case-study">
-                <summary>MongoDB 조회 오류를 해결한 과정</summary>
+                <summary>문제 해결 요약</summary>
                 <div class="case-body">
                   <div class="case-block">
                     <h4>문제</h4>
@@ -210,40 +211,40 @@
                     <h4>판단과 구현</h4>
                     <p>출력된 쿼리를 확인해 설정 충돌을 파악했습니다. 우선 Criteria로 검색 기능을 구현한 뒤, MongoDB용 Querydsl 설정을 구성해 조회 로직을 개선했습니다.</p>
                   </div>
-                  <figure class="evidence">
-                    <a href="./assets/movieboard-architecture.png" aria-label="무비보드 배포 구조 원본 이미지 보기">
-                      <img src="./assets/movieboard-architecture.png" width="1220" height="500" loading="lazy" decoding="async" alt="무비보드 배포 구조. GitHub의 컨테이너 이미지와 AWS ECR·ECS, 로드 밸런서, 데이터베이스가 연결되어 있습니다.">
-                    </a>
-                    <figcaption>프로젝트 당시 배포 구조</figcaption>
-                  </figure>
                 </div>
               </details>
-              <div class="project-links">
-                <a href="https://mixed-gargoyle-a30.notion.site/MovieBoard-23-04-23-07-161a262f9ced4f309130544a9c10e9bb" aria-label="무비보드 문제 해결 기록 (Notion)">문제 해결 기록 (Notion)</a>
-                <a href="https://zeno1030.tistory.com/24">MongoDB 기술 글</a>
-              </div>
+              <section class="project-deployment" aria-label="배포 구조">
+                <h4 class="project-subheading">배포 구조</h4>
+                <figure class="evidence">
+                  <a href="./assets/movieboard-architecture.png" aria-label="무비보드 배포 구조 원본 이미지 보기" target="_blank" rel="noopener noreferrer">
+                    <img src="./assets/movieboard-architecture.png" width="1220" height="500" loading="lazy" decoding="async" alt="무비보드 배포 구조. GitHub의 컨테이너 이미지와 AWS ECR·ECS, 로드 밸런서, 데이터베이스가 연결되어 있습니다.">
+                  </a>
+                  <figcaption>프로젝트 당시 배포 구조</figcaption>
+                </figure>
+              </section>
             </div>
           </article>
 
           <article class="project" id="codeython" data-category="team" aria-labelledby="codeython-heading">
-            <div class="project-meta">
-              <p class="project-category">사이드 팀 프로젝트</p>
-              <h3 id="codeython-heading"><a href="#codeython">CodeyThon</a></h3>
-              <p class="project-date">2024.03–2024.05</p>
-              <p class="project-role">백엔드 리더 · 백엔드 개발</p>
-              <ul class="tags" aria-label="CodeyThon 사용 기술">
-                <li>Java</li><li>Spring Boot</li><li>Spring Security</li><li>STOMP</li><li>MySQL</li>
-              </ul>
+            <div class="project-header">
+              <div class="project-meta">
+                <h3 id="codeython-heading"><a href="#codeython">CodeyThon</a></h3>
+                <p class="project-caption">2024.03–2024.05 · 백엔드 리더 · 백엔드 개발</p>
+              </div>
+              <nav class="project-links" aria-label="프로젝트 관련 자료">
+                <a class="notion-link" href="https://mixed-gargoyle-a30.notion.site/CodeyThon-24-04-24-05-b16694c1e68440efa8568594671aa785" aria-label="CodeyThon 이슈 해결 방법 (Notion)">이슈 해결 방법</a>
+                <a href="https://github.com/zeno1030/Codeython-server">GitHub 서버 코드</a>
+              </nav>
             </div>
             <div class="project-content">
               <p class="project-description">웹 IDE에서 함께 알고리즘 문제를 풀고, 채팅과 경험치·랭킹을 통해 학습에 참여하는 서비스입니다.</p>
+              <h4 class="project-subheading">담당한 일</h4>
               <ul class="contributions">
-                <li>DB 설계와 Spring Security·bcrypt 기반 회원가입·로그인 구현</li>
-                <li>STOMP 기반 대기실 채팅, 입장 알림, 실시간 게임 환경 구현</li>
-                <li>공통 예외 처리와 JUnit 5 단위 테스트 작성</li>
+                <li>회원가입·로그인, 대기실 채팅·입장 알림·실시간 게임 환경 구현</li>
+                <li>STOMP JWT 검증, 공통 예외 처리와 JUnit 5 단위 테스트 구성</li>
               </ul>
               <details class="case-study">
-                <summary>실시간 인증과 오류 응답을 정리한 과정</summary>
+                <summary>문제 해결 요약</summary>
                 <div class="case-body">
                   <div class="case-block">
                     <h4>WebSocket 연결 해제</h4>
@@ -257,64 +258,57 @@
                     <h4>추가로 제안한 개선</h4>
                     <p>랭킹 요청마다 전체 경험치를 계산하는 구조에 대해, 배치 작업으로 미리 집계한 값을 조회하는 방식을 제안했습니다.</p>
                   </div>
-                  <figure class="evidence">
-                    <a href="./assets/codeython-architecture.png" aria-label="CodeyThon 배포 구조 원본 이미지 보기">
-                      <img src="./assets/codeython-architecture.png" width="1160" height="640" loading="lazy" decoding="async" alt="CodeyThon 배포 구조. Krampoline에서 프런트엔드와 Spring Boot 백엔드가 HTTP·STOMP로 통신하며 MySQL을 사용합니다.">
-                    </a>
-                    <figcaption>프로젝트 당시 배포 구조</figcaption>
-                  </figure>
-                  <figure class="evidence">
-                    <a href="./assets/codeython-screens.png" aria-label="CodeyThon 서비스 화면 원본 이미지 보기">
-                      <img src="./assets/codeython-screens.png" width="2780" height="840" loading="lazy" decoding="async" alt="CodeyThon 팀 프로젝트의 대기실 채팅 화면과 알고리즘 풀이를 위한 웹 IDE 화면">
-                    </a>
-                    <figcaption>팀 프로젝트의 대기실과 웹 IDE 화면</figcaption>
-                  </figure>
                 </div>
               </details>
-              <div class="project-links">
-                <a href="https://mixed-gargoyle-a30.notion.site/CodeyThon-24-04-24-05-b16694c1e68440efa8568594671aa785" aria-label="CodeyThon 문제 해결 기록 (Notion)">문제 해결 기록 (Notion)</a>
-                <a href="https://github.com/zeno1030/Codeython-server">GitHub 서버 코드</a>
-              </div>
+              <section class="project-deployment" aria-label="배포 구조">
+                <h4 class="project-subheading">배포 구조</h4>
+                <figure class="evidence">
+                  <a href="./assets/codeython-architecture.png" aria-label="CodeyThon 배포 구조 원본 이미지 보기" target="_blank" rel="noopener noreferrer">
+                    <img src="./assets/codeython-architecture.png" width="1160" height="640" loading="lazy" decoding="async" alt="CodeyThon 배포 구조. Krampoline에서 프런트엔드와 Spring Boot 백엔드가 HTTP·STOMP로 통신하며 MySQL을 사용합니다.">
+                  </a>
+                  <figcaption>프로젝트 당시 배포 구조</figcaption>
+                </figure>
+              </section>
             </div>
           </article>
 
           <article class="project" id="running-planet" data-category="team" aria-labelledby="running-heading">
-            <div class="project-meta">
-              <p class="project-category">사이드 팀 프로젝트</p>
-              <h3 id="running-heading"><a href="#running-planet">러닝 플래닛</a></h3>
-              <p class="project-date">2024.05 시작</p>
-              <p class="project-role">백엔드 리더 · 백엔드 개발</p>
-              <ul class="tags" aria-label="러닝 플래닛 사용 기술">
-                <li>Java</li><li>Spring Boot</li><li>Querydsl</li><li>MySQL</li><li>AWS S3</li><li>JMeter</li>
-              </ul>
+            <div class="project-header">
+              <div class="project-meta">
+                <h3 id="running-heading"><a href="#running-planet">러닝 플래닛</a></h3>
+                <p class="project-caption">2024.05 시작 · 백엔드 리더 · 백엔드 개발</p>
+              </div>
+              <nav class="project-links" aria-label="프로젝트 관련 자료">
+                <a class="notion-link" href="https://mixed-gargoyle-a30.notion.site/RunningPlanet-24-05-f56d5f71321c4848a8d5227c63d6eb66" aria-label="러닝 플래닛 이슈 해결 방법 (Notion)">이슈 해결 방법</a>
+                <a href="https://github.com/zeno1030/Running-planet-server">GitHub 서버 코드</a>
+                <a href="https://zeno1030.tistory.com/26" aria-label="테스트 기술 블로그 글">기술 블로그</a>
+              </nav>
             </div>
             <div class="project-content">
               <p class="project-description">러닝 거리와 경험치에 따라 행성 이미지가 바뀌고, 크루 활동과 미션에 참여할 수 있는 러닝 앱입니다.</p>
+              <h4 class="project-subheading">담당한 일</h4>
               <ul class="contributions">
-                <li>게시글·댓글·좋아요와 S3 이미지 연동 구현</li>
-                <li>행성 진행도와 Querydsl 기반 개인·크루 랭킹 구현</li>
-                <li>이미지 URL 저장을 JdbcTemplate 일괄 INSERT로 개선</li>
+                <li>게시글·댓글·좋아요, 행성 진행도와 개인·크루 랭킹 구현</li>
+                <li>이미지 URL 일괄 저장으로 부하 테스트 총 소요 시간 73초에서 58초로 단축</li>
               </ul>
-
-              <figure class="benchmark" aria-labelledby="benchmark-heading">
-                <figcaption id="benchmark-heading">
-                  <span>이미지 등록 부하 테스트</span>
-                  <strong>15초 단축</strong>
-                </figcaption>
-                <div class="benchmark-measurement">
-                  <div><span>JPA 개별 INSERT</span><strong>73초</strong></div>
-                  <span class="benchmark-track" aria-hidden="true"><span class="benchmark-before"></span></span>
-                </div>
-                <div class="benchmark-measurement">
-                  <div><span>JdbcTemplate 일괄 INSERT</span><strong>58초</strong></div>
-                  <span class="benchmark-track" aria-hidden="true"><span class="benchmark-after"></span></span>
-                </div>
-                <p>JMeter · 사용자 100명, 1인당 이미지 10장<br>동일한 부하 조건에서 총 소요 시간을 비교했습니다.</p>
-              </figure>
-
               <details class="case-study">
-                <summary>저장 성능과 테스트 환경을 개선한 과정</summary>
+                <summary>문제 해결 요약</summary>
                 <div class="case-body">
+                  <figure class="benchmark" aria-labelledby="benchmark-heading">
+                    <figcaption id="benchmark-heading">
+                      <span>이미지 등록 부하 테스트</span>
+                      <strong>15초 단축</strong>
+                    </figcaption>
+                    <div class="benchmark-measurement">
+                      <div><span>JPA 개별 INSERT</span><strong>73초</strong></div>
+                      <span class="benchmark-track" aria-hidden="true"><span class="benchmark-before"></span></span>
+                    </div>
+                    <div class="benchmark-measurement">
+                      <div><span>JdbcTemplate 일괄 INSERT</span><strong>58초</strong></div>
+                      <span class="benchmark-track" aria-hidden="true"><span class="benchmark-after"></span></span>
+                    </div>
+                    <p>JMeter · 사용자 100명, 1인당 이미지 10장<br>동일한 부하 조건에서 총 소요 시간을 비교했습니다.</p>
+                  </figure>
                   <div class="case-block">
                     <h4>일괄 저장으로 변경</h4>
                     <p>여러 이미지를 등록할 때 URL마다 INSERT가 실행되는 구조를 확인했습니다. JdbcTemplate 일괄 INSERT로 변경한 뒤 같은 조건으로 부하 테스트를 진행해 73초와 58초의 결과를 비교했습니다.</p>
@@ -327,41 +321,39 @@
                     <h4>논리 삭제 후 데이터 정리</h4>
                     <p>논리 삭제 조건 때문에 테스트 종료 후 데이터가 남는 문제를 로그로 확인했습니다. 데이터 정리에 JdbcTemplate을 사용해 다음 테스트에 영향을 주던 잔여 데이터를 제거했습니다.</p>
                   </div>
-                  <figure class="evidence">
-                    <a href="./assets/running-architecture.png" aria-label="러닝 플래닛 배포 구조 원본 이미지 보기">
-                      <img src="./assets/running-architecture.png" width="1170" height="508" loading="lazy" decoding="async" alt="러닝 플래닛 배포 구조. AWS의 프런트엔드와 Java Spring 백엔드, 데이터베이스 및 GitHub 연동 구성이 표시되어 있습니다.">
-                    </a>
-                    <figcaption>프로젝트 당시 배포 구조</figcaption>
-                  </figure>
                 </div>
               </details>
-              <div class="project-links">
-                <a href="https://mixed-gargoyle-a30.notion.site/RunningPlanet-24-05-f56d5f71321c4848a8d5227c63d6eb66" aria-label="러닝 플래닛 문제 해결 기록 (Notion)">문제 해결 기록 (Notion)</a>
-                <a href="https://github.com/zeno1030/Running-planet-server">GitHub 서버 코드</a>
-                <a href="https://zeno1030.tistory.com/26">테스트 기술 글</a>
-              </div>
+              <section class="project-deployment" aria-label="배포 구조">
+                <h4 class="project-subheading">배포 구조</h4>
+                <figure class="evidence">
+                  <a href="./assets/running-architecture.png" aria-label="러닝 플래닛 배포 구조 원본 이미지 보기" target="_blank" rel="noopener noreferrer">
+                    <img src="./assets/running-architecture.png" width="1170" height="508" loading="lazy" decoding="async" alt="러닝 플래닛 배포 구조. AWS의 프런트엔드와 Java Spring 백엔드, 데이터베이스 및 GitHub 연동 구성이 표시되어 있습니다.">
+                  </a>
+                  <figcaption>프로젝트 당시 배포 구조</figcaption>
+                </figure>
+              </section>
             </div>
           </article>
 
           <article class="project" id="todadiary" data-category="team" aria-labelledby="toda-heading">
-            <div class="project-meta">
-              <p class="project-category">사이드 팀 프로젝트</p>
-              <h3 id="toda-heading"><a href="#todadiary">ToDaDiary</a></h3>
-              <p class="project-date">2024.02 시작</p>
-              <p class="project-role">백엔드 개발</p>
-              <ul class="tags" aria-label="ToDaDiary 사용 기술">
-                <li>Java</li><li>Spring Boot</li><li>MySQL</li><li>AWS S3</li><li>REST Docs</li><li>Swagger</li>
-              </ul>
+            <div class="project-header">
+              <div class="project-meta">
+                <h3 id="toda-heading"><a href="#todadiary">ToDaDiary</a></h3>
+                <p class="project-caption">2024.02 시작 · 백엔드 개발</p>
+              </div>
+              <nav class="project-links" aria-label="프로젝트 관련 자료">
+                <a class="notion-link" href="https://mixed-gargoyle-a30.notion.site/ToDa-24-02-603d8feb914549609d34ac59ee8c275b" aria-label="ToDaDiary 이슈 해결 방법 (Notion)">이슈 해결 방법</a>
+              </nav>
             </div>
             <div class="project-content">
               <p class="project-description">GPT API로 키워드 기반 일기 초안을 만들고, 작성한 일기의 감정 흐름을 확인하는 서비스입니다.</p>
+              <h4 class="project-subheading">담당한 일</h4>
               <ul class="contributions">
-                <li>일기 CRUD와 본문·이모지·이미지 저장 기능 구현</li>
-                <li>AWS S3 이미지 저장 환경 구성 및 테스트용 Mock URL 적용</li>
-                <li>컨트롤러 테스트 기반 API 문서 생성 환경 구성</li>
+                <li>일기 CRUD와 본문·이모지·이미지 저장, AWS S3 연동 구현</li>
+                <li>Mock 이미지 URL을 이용한 테스트 환경과 API 문서 생성 환경 구성</li>
               </ul>
               <details class="case-study">
-                <summary>멀티파트 API 문서의 누락을 검토한 과정</summary>
+                <summary>문제 해결 요약</summary>
                 <div class="case-body">
                   <div class="case-block">
                     <h4>문제</h4>
@@ -373,11 +365,17 @@
                   </div>
                 </div>
               </details>
-              <div class="project-links">
-                <a href="https://mixed-gargoyle-a30.notion.site/ToDa-24-02-603d8feb914549609d34ac59ee8c275b" aria-label="ToDaDiary 문제 해결 기록 (Notion)">문제 해결 기록 (Notion)</a>
-              </div>
+              <section class="project-deployment" aria-label="배포 환경">
+                <h4 class="project-subheading">배포 환경</h4>
+                <dl class="deployment-environment">
+                  <div><dt>서버</dt><dd>AWS EC2 · Spring Boot</dd></div>
+                  <div><dt>데이터베이스</dt><dd>MySQL</dd></div>
+                  <div><dt>이미지 저장소</dt><dd>AWS S3</dd></div>
+                </dl>
+              </section>
             </div>
           </article>
+          </div>
         </div>
       </section>
 

@@ -1,38 +1,34 @@
-const filters = document.querySelector(".filters");
-const filterButtons = [...filters.querySelectorAll("button")];
+const projectPicker = document.querySelector(".project-picker");
+const projectButtons = [...projectPicker.querySelectorAll("button[data-project]")];
 const projects = [...document.querySelectorAll(".project")];
-const filterStatus = document.querySelector("#filter-status");
 const header = document.querySelector(".site-header");
 const navigationLinks = [...document.querySelectorAll("[data-nav]")];
 const navigationSections = [...document.querySelectorAll("[data-nav-section]")];
 
-function filterProjects(category) {
-  for (const button of filterButtons) {
-    button.setAttribute("aria-pressed", String(button.dataset.filter === category));
+function selectProject(id) {
+  if (!projects.some(project => project.id === id)) return;
+  for (const button of projectButtons) {
+    button.setAttribute("aria-pressed", String(button.dataset.project === id));
   }
-
-  let visibleCount = 0;
   for (const project of projects) {
-    project.hidden = category !== "all" && project.dataset.category !== category;
-    if (!project.hidden) visibleCount += 1;
+    project.hidden = project.id !== id;
   }
-
-  const selectedButton = filterButtons.find(button => button.dataset.filter === category);
-  filterStatus.textContent = `${selectedButton.textContent} 프로젝트 ${visibleCount}개`;
   scheduleNavigationUpdate();
 }
 
-filters.addEventListener("click", (event) => {
-  const selected = event.target.closest("button[data-filter]");
-  if (selected) filterProjects(selected.dataset.filter);
+projectPicker.addEventListener("click", (event) => {
+  const selected = event.target.closest("button[data-project]");
+  if (!selected) return;
+  selectProject(selected.dataset.project);
+  window.history.replaceState(null, "", `#${selected.dataset.project}`);
 });
-filters.hidden = false;
+projectPicker.hidden = false;
 
 function revealLinkedProject() {
   const target = document.getElementById(window.location.hash.slice(1));
   const project = target?.closest(".project");
-  if (project?.hidden) {
-    filterProjects("all");
+  if (project) {
+    selectProject(project.id);
     target.scrollIntoView();
   }
 }
@@ -82,6 +78,7 @@ function scheduleNavigationUpdate() {
 window.addEventListener("scroll", scheduleNavigationUpdate, { passive: true });
 window.addEventListener("resize", scheduleNavigationUpdate);
 scheduleNavigationUpdate();
+selectProject(projects[0].id);
 revealLinkedProject();
 
 if ("IntersectionObserver" in window) {
