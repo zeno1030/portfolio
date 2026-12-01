@@ -24,3 +24,25 @@ filters.addEventListener("click", (event) => {
 });
 
 filters.hidden = false;
+
+if ("IntersectionObserver" in window) {
+  const revealObserver = new IntersectionObserver((entries) => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+
+      entry.target.classList.add("is-revealed");
+      revealObserver.unobserve(entry.target);
+    }
+  }, {
+    threshold: 0,
+    rootMargin: "0px 0px 60px 0px",
+  });
+
+  const revealTargets = document.querySelectorAll(
+    ".hero-inner, .section:not(#projects), .card"
+  );
+
+  for (const target of revealTargets) {
+    revealObserver.observe(target);
+  }
+}
